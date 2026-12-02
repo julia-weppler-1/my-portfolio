@@ -1,11 +1,10 @@
-
 * {
   font-family: "Poppins", sans-serif;
   margin: 0;
 }
 
 body {
-  background-color: #FAF9F6;
+  background-color: #faf9f6;
   width: 100%;
 }
 
@@ -40,22 +39,18 @@ a {
   cursor: pointer;
 }
 
-/* width */
 ::-webkit-scrollbar {
   width: 5px;
 }
 
-/* Track */
 ::-webkit-scrollbar-track {
-  background: #FAF9F6;
+  background: #faf9f6;
 }
 
-/* Handle */
 ::-webkit-scrollbar-thumb {
   background: #888;
 }
 
-/* Handle on hover */
 ::-webkit-scrollbar-thumb:hover {
   background: #555;
 }

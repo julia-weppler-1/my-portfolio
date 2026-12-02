@@ -5,7 +5,8 @@ const projects = [
   {
     title:
       "Visualization Literacy in United States Classrooms: A Qualitative Analysis of State K–12 Learning Standards",
-    category: "Northeastern University | Research Apprenticeship | Conditional Acceptance to IEEE VIS 2026",
+    category:
+      "Northeastern University | Research Apprenticeship | Conditional Acceptance to IEEE VIS 2026",
     description:
       "I was fortunate to be accepted into Northeastern University's Khoury College Research Apprenticeship Program for the Spring 2026 semester, through which I had the opportunity to work under Dr. Michelle Borkin and Mackenzie Creamer in the Khoury Visualization Lab. Our research explored how visualization literacy — the ability to read and interpret graphical displays of data — is represented in K–12 learning standards across the United States, collecting and analyzing over 5,000 visualization-related standards from a representative 20 states. I contributed to the qualitative coding and thematic analysis pipeline, helping to identify patterns in the tasks and visual idioms students are expected to learn across grade levels. As of July 2026, this work was conditionally accepted to the IEEE VIS 2026 poster session. The full work will be submitted to ACM CHI 2027.",
     image: [
@@ -15,78 +16,18 @@ const projects = [
           "Research poster submitted to IEEE VIS 2026 poster session, summarizing the methodology, dataset, and preliminary findings from a qualitative analysis of K–12 visualization literacy standards across the United States.",
       },
     ],
-    video: {},
-    githubLink: "",
-    glitchLink: "",
-    reportLink: "",
     pdfFile: "IEEE_VisLit_poster_manuscript.pdf",
-  },
-  {
-    title:
-      "Sparse Sensor Placement for Dissolved Oxygen Monitoring in the Gulf of Mexico Using Genetic Algorithms",
-    category: "Northeastern University | Foundations of AI",
-    description:
-      "I developed a genetic algorithm pipeline to solve the sparse sensor placement problem for dissolved oxygen monitoring in the Gulf of Mexico, determining which spatial grid locations best enable reconstruction of the broader water-quality field under a fixed sensor budget. Working with real-world observational data from the Gulf Coast Ocean Observing System, including substantial missing values and irregular temporal coverage, I implemented and evaluated the algorithm across two spatial resolutions and six budget levels, comparing performance against a random placement baseline. My results showed that the genetic algorithm consistently outperformed random placement by 33–56% in reconstruction error across all configurations, demonstrating that even under imperfect real-world data conditions, optimization can meaningfully guide environmental monitoring network design.",
-    image: [
-      {
-        url: `${process.env.PUBLIC_URL}/fig1_RMSE_budget1.png`,
-        description:
-          "At 15km resolution, the genetic algorithm (solid line) outperforms random sensor placement (dashed line) by 33–51% across all budget levels. While random placement shows little improvement as more sensors are added, the GA's reconstruction error drops steadily, reaching 0.787 mg/L at an 80% sensor budget.",
-      },
-      {
-        url: `${process.env.PUBLIC_URL}/fig1_RMSE_budget2.png`,
-        description:
-          "At 25km resolution, the genetic algorithm achieves 38–56% lower reconstruction error than random placement, with the gap widening at higher budgets. The coarser grid yields lower absolute error overall, likely because averaging observations into larger cells smooths local noise and simplifies the spatial field.",
-      },
-      {
-        url: `${process.env.PUBLIC_URL}/fig2_convergence_informed.png`,
-        description:
-          "GA convergence curves when half the initial population is seeded with high-variance sensor locations. This informed initialization gives the algorithm a head start, producing faster early improvement, especially at lower sensor budgets, before stabilizing at a final solution.",
-      },
-      {
-        url: `${process.env.PUBLIC_URL}/fig2_convergence_uninformed.png`,
-        description:
-          "GA convergence curves when the entire initial population is randomly initialized. The algorithm still reliably finds strong solutions across all 12 configurations, but takes more generations to converge compared to informed seeding, particularly at lower budgets.",
-      },
-      {
-        url: `${process.env.PUBLIC_URL}/fig3_placement1.png`,
-        description:
-          "GA-selected sensor locations at 30% and 70% budgets overlaid on mean dissolved oxygen concentration across the 15km grid. At 30%, sensors cluster in the high-DO upper-left corner; at 70%, coverage expands across the full monitoring region.",
-      },
-      {
-        url: `${process.env.PUBLIC_URL}/fig3_placement2.png`,
-        description:
-          "GA-selected sensor locations at 30% and 70% budgets on the coarser 25km grid. The same spatial prioritization pattern emerges — high-DO boundary cells are selected first, with the southern and eastern portions filled in as the budget grows.",
-      },
-      {
-        url: `${process.env.PUBLIC_URL}/fig4_monthly_rmse1.png`,
-        description:
-          "Distribution of reconstruction error across 12 held-out test months at each sensor budget level for the 15km grid. Higher budgets reduce both the median error and the spread, though some months remain harder to reconstruct even with more sensors.",
-      },
-      {
-        url: `${process.env.PUBLIC_URL}/fig4_monthly_rmse2.png`,
-        description:
-          "Distribution of per-month reconstruction error at each budget level for the 25km grid. The narrowing interquartile range with increasing budget is especially pronounced here, indicating that the coarser grid produces more consistently accurate reconstructions as sensor count grows.",
-      },
-    ],
-    video: {},
-    githubLink: "https://github.com/julia-weppler-1/CS5100-Final-Project",
-    glitchLink: "",
-    reportLink: "",
-    pdfFile: "CS5100_FINAL_JULIA_WEPPLER.pdf",
   },
   {
     title: "TRACE: Visualizing Parent-Child Physiological Concordance",
     category: "Northeastern University | Information Visualization",
     description:
       "The goal of this project was to develop a dashboard that provides clinicians with a tool to communicate meaningful information to parents about their interactions during recorded interactions between parents and children with autism. This project was built in in collaboration with factulty from the Northeastern Vis Lab, Bouvé College of Health Sciences, and University of Kansas Medical Center with intended submission to EuroVis 2027. To learn more about the report behind the dashboard, click ",
-    image: [],
     video: {
       url: `${process.env.PUBLIC_URL}/synchro-demo.mp4`,
       caption: "A quick overview of the dashboard built with Plotly Dash.",
     },
     githubLink: "https://github.com/julia-weppler-1/SynchronyVisDashboard",
-    glitchLink: "",
     reportLink:
       "https://julia-weppler-1.github.io/Barry-Weppler-CS7250-Final-Project/",
     pdfFile: "Visualizing-Synchrony.pdf",
@@ -96,23 +37,18 @@ const projects = [
     category: "Stockholm Environment Institute",
     description:
       "I built F3-EPO as part of my internship for the Stockholm Environment Institute. The frontend was created using React and D3, and the backend was created using a LAMP stack + R script for the calculations. To learn more about the report behind the dashboard, click ",
-    image: [],
     video: {
       url: `${process.env.PUBLIC_URL}/F3-EPO-DEMO.web.mp4`,
       caption: "Short demo walk-through, as the site is still in beta.",
     },
-    githubLink: "",
     reportLink: "https://www.equityreview.org/extraction-equity-2023",
-    glitchLink: "",
   },
   {
     title: "Personal Portfolio Website",
     category: "Personal Project",
     description:
       "This personal portfolio website was built with React to showcase my projects, skills, and resume.",
-    image: [],
     githubLink: "https://github.com/julia-weppler-1/my-portfolio",
-    glitchLink: "",
   },
   {
     title: "Excel Add-in for Policy Research Database",
@@ -161,8 +97,6 @@ const projects = [
           "Certain users are granted access to perform custom, read-only queries for deeper analysis.",
       },
     ],
-    githubLink: "",
-    glitchLink: "",
   },
   {
     title: "Data Dashboard",
@@ -201,69 +135,15 @@ const projects = [
       },
     ],
     githubLink: "https://github.com/julia-weppler-1/data-viz-dashboard.git",
-    glitchLink: "",
   },
   {
-    title: "EagleApps Planning",
-    category: "CSCI3356 - Software Engineering",
+    title:
+      "Sparse Sensor Placement for Dissolved Oxygen Monitoring in the Gulf of Mexico Using Genetic Algorithms",
+    category: "Northeastern University | Foundations of AI",
     description:
-      "Since the Boston College Course Info API is not deployed, I am unable to provide a link to the app. However, I can provide a link to the codebase. The app was built using Django, SQLite, and a custom API for app functionality, and Git for version control. Below is a walk-through of the application from the perspective of both a student and a department administrator. The main focus of the design choices was to make the application fit seamlessly into existing Boston College application platforms.",
-    image: [
-      {
-        url: `${process.env.PUBLIC_URL}/EagleApps-Login.png`,
-        description:
-          "First, users will be prompted to login using Google SSO with their Boston College Credentials.",
-      },
-      {
-        url: `${process.env.PUBLIC_URL}/EagleApps-Year-Select.png`,
-        description:
-          "Next, if they are a new user, they will be prompted to fill out the following information. They will not be able to continue without finishing the required fields.",
-      },
-      {
-        url: `${process.env.PUBLIC_URL}/EagleApps-Progress.png`,
-        description:
-          "If they are a returning user, they will instead be brought to the landing page. If they already have courses in their plan, they will see their credit progress.",
-      },
-      {
-        url: `${process.env.PUBLIC_URL}/EagleApps-Plan-View-Student.png`,
-        description:
-          'If they click on "Build Plan" on the menu above, they will be brought to the view of their plan. Students can have up to 3 plans to alternate between, and will receive suggestions for courses not yet taken based on their major. Additionally, they can add credits from AP classes, to account for requirements that can be fulfilled prior to starting college. Students currently must manually set classes as "Planned", "In Progress", or "Completed". The menu has been cut off from the screenshot to show the entire plan view.',
-      },
-      {
-        url: `${process.env.PUBLIC_URL}/EagleApps-Course-Search.png`,
-        description:
-          'Next, if the user navigates to "Search Courses", they will be able to find courses by department. In future work on this progress, it would be helpful to implement a fully-functional free-text search, though that was out of the scope of this project.',
-      },
-      {
-        url: `${process.env.PUBLIC_URL}/EagleApps-Add-Course.png`,
-        description:
-          "Students can add a desired course to thier plan by specifying what year and semester they'd like to include it in.",
-      },
-      {
-        url: `${process.env.PUBLIC_URL}/EagleApps-Plan-View.png`,
-        description:
-          "If a user is an advisor, they will have student's associated to their account in the database. They will be able to see these students' plans and toggle through them on their \"Plan View\" page (the selected student's plan is empty). Information about what courses the student needs was not included in the MVP from the advisor's page as they should have that info already, but this should be included in future iterations.",
-      },
-      {
-        url: `${process.env.PUBLIC_URL}/EagleApps-Dept-View.png`,
-        description:
-          "If a user is an administartor and would like a department-view, they will be able to see how many students have a class in their plan by semester and year, so that the University can estimate how many seats they will need for that course.",
-      },
-    ],
-    githubLink: "https://github.com/julia-weppler-1/EagleApps",
-    glitchLink: "",
-  },
-  {
-    title: "Machine Learning Final Project",
-    category: "CSCI3345 Machine Learning",
-    description:
-      "A final group project which aimed to model the factors contributing to hypoxia in the Cape Cod Bay, comparing the effectiveness of Logistic Regression and eXtreme Gradient Boosting. we found that our " +
-      "XGBoost model with SMOTE and hyperparameter tuning achieved the highest recall at 0.913. Our Logistic Regression model also performed well with SMOTE and tuning, achieving a recall of 0.818. Both models outperformed " +
-      "their respective baselines and yielded results comparable to other methods in related research.",
-    image: [],
-    githubLink: "https://github.com/trailorr/2025MLProject",
-    glitchLink: "",
-    pdfFile: "ML_Report.pdf",
+      "I developed a genetic algorithm pipeline to solve the sparse sensor placement problem for dissolved oxygen monitoring in the Gulf of Mexico, determining which spatial grid locations best enable reconstruction of the broader water-quality field under a fixed sensor budget. Working with real-world observational data from the Gulf Coast Ocean Observing System, including substantial missing values and irregular temporal coverage, I implemented and evaluated the algorithm across two spatial resolutions and six budget levels, comparing performance against a random placement baseline. My results showed that the genetic algorithm consistently outperformed random placement by 33–56% in reconstruction error across all configurations, demonstrating that even under imperfect real-world data conditions, optimization can meaningfully guide environmental monitoring network design.",
+    githubLink: "https://github.com/julia-weppler-1/CS5100-Final-Project",
+    pdfFile: "CS5100_FINAL_JULIA_WEPPLER.pdf",
   },
 ];
 
@@ -331,10 +211,19 @@ function PdfSlide({ url, title }) {
       >
         <div className="pdf-fallback">
           <p>Your browser can’t display this PDF inline.</p>
-          <a href={url} target="_blank" rel="noopener noreferrer">Open the poster in a new tab</a>
+          <a href={url} target="_blank" rel="noopener noreferrer">
+            Open the poster in a new tab
+          </a>
         </div>
       </object>
-      <a className="pdf-open-link" href={url} target="_blank" rel="noopener noreferrer">Open full size ↗</a>
+      <a
+        className="pdf-open-link"
+        href={url}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Open full size ↗
+      </a>
     </div>
   );
 }
@@ -342,20 +231,22 @@ function PdfSlide({ url, title }) {
 function ImageCarousel({ images, title }) {
   const slides = useMemo(() => (images || []).filter(Boolean), [images]);
   const [index, setIndex] = useState(0);
-  const clamp = (i) =>
-    slides.length ? Math.max(0, Math.min(i, slides.length - 1)) : 0;
+  const count = slides.length;
+  const clamp = (i) => (count ? Math.max(0, Math.min(i, count - 1)) : 0);
   const next = () => setIndex((i) => clamp(i + 1));
   const prev = () => setIndex((i) => clamp(i - 1));
   const goTo = (i) => setIndex(clamp(i));
 
   useEffect(() => {
+    const step = (d) =>
+      setIndex((i) => (count ? Math.max(0, Math.min(i + d, count - 1)) : 0));
     const onKey = (e) => {
-      if (e.key === "ArrowRight") next();
-      if (e.key === "ArrowLeft") prev();
+      if (e.key === "ArrowRight") step(1);
+      if (e.key === "ArrowLeft") step(-1);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, []);
+  }, [count]);
 
   const swipe = useSwipe(next, prev);
   const transform = `translateX(-${index * 100}%)`;
@@ -468,15 +359,6 @@ const Projects = () => {
                   rel="noopener noreferrer"
                 >
                   GitHub
-                </a>
-              )}
-              {project.glitchLink && (
-                <a
-                  href={project.glitchLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Glitch
                 </a>
               )}
               {pdfUrl && (

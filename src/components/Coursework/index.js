@@ -52,7 +52,7 @@ const Coursework = () => {
         "A capstone course for the Environmental Studies minor, integrating scientific analysis, policy considerations, and sustainability research. Focused on applying data science techniques to environmental forecasting and ecosystem modeling.",
       work: "Completed a senior thesis forecasting the impacts of temperature and pH on areal coverage of eelgrass (Zostera marina) using XGBoost. Developed predictive models to assess ecological vulnerability under future climate scenarios, contributing to sustainable coastal management research.",
     },
-        {
+    {
       code: "ENVS3355",
       title: "Sustainable Cities",
       description:

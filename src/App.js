@@ -1,4 +1,3 @@
-
 import React, { useEffect, useState } from "react";
 import "./App.css";
 import HomePage from "./components/Home";
@@ -9,25 +8,15 @@ import Coursework from "./components/Coursework";
 export default function App() {
   const [showBackToTopBtn, setShowBackToTopBtn] = useState(false);
 
-  const toggleVisible = () => {
-    const scrolled = document.documentElement.scrollTop;
-    if (scrolled > 500) {
-      setShowBackToTopBtn(true);
-    } else if (scrolled <= 500) {
-      setShowBackToTopBtn(false);
-    }
-  };
-
   useEffect(() => {
+    const toggleVisible = () =>
+      setShowBackToTopBtn(document.documentElement.scrollTop > 500);
     window.addEventListener("scroll", toggleVisible);
+    return () => window.removeEventListener("scroll", toggleVisible);
   }, []);
 
-  function scrollToTop() {
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth",
-    });
-  }
+  const scrollToTop = () => window.scrollTo({ top: 0, behavior: "smooth" });
+
   return (
     <>
       <div className="app-section" id="home">

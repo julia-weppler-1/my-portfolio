@@ -30,10 +30,6 @@
   width: 30%;
 }
 
-.navbar-left > a {
-  justify-content: flex-start;
-}
-
 .navbar-right-options {
   color: #121212;
   width: 40%;
@@ -64,6 +60,8 @@
   z-index: 1;
 }
 
-.navbar-menu-options > svg {
-  font-size: 3rem;
+.navbar-right-menubar button {
+  background: none;
+  color: #121212;
+  font-size: 1.2rem;
 }

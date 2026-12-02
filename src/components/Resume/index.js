@@ -10,15 +10,15 @@ const Resume = () => {
       <div className="resume-container">
         <div className="download-button">
           <a
-            href={`${process.env.PUBLIC_URL}/Weppler-Resume-Fall-2026.pdf`}
-            download="Weppler-Resume-Fall-2026.pdf"
+            href={`${process.env.PUBLIC_URL}/Julia_Weppler_CV.pdf`}
+            download="Julia_Weppler_CV.pdf"
           >
-            Download Resume (PDF)
+            Download CV (PDF)
           </a>
         </div>
         <div className="pdf-viewer">
           <embed
-            src={`${process.env.PUBLIC_URL}/Weppler-Resume-Fall-2026.pdf`}
+            src={`${process.env.PUBLIC_URL}/Julia_Weppler_CV.pdf`}
             type="application/pdf"
             width="100%"
             height="100%"
