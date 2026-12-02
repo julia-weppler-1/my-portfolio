@@ -8,7 +8,7 @@ const projects = [
     category:
       "Northeastern University | Research Apprenticeship | Conditional Acceptance to IEEE VIS 2026",
     description:
-      "I was fortunate to be accepted into Northeastern University's Khoury College Research Apprenticeship Program for the Spring 2026 semester, through which I had the opportunity to work under Dr. Michelle Borkin and Mackenzie Creamer in the Khoury Visualization Lab. Our research explored how visualization literacy — the ability to read and interpret graphical displays of data — is represented in K–12 learning standards across the United States, collecting and analyzing over 5,000 visualization-related standards from a representative 20 states. I contributed to the qualitative coding and thematic analysis pipeline, helping to identify patterns in the tasks and visual idioms students are expected to learn across grade levels. As of July 2026, this work was conditionally accepted to the IEEE VIS 2026 poster session. The full work will be submitted to ACM CHI 2027.",
+      "I was fortunate to be accepted into Northeastern University's Khoury College Research Apprenticeship Program for the Spring 2026 semester, through which I had the opportunity to work under Dr. Michelle Borkin and Mackenzie Creamer in the Khoury Visualization Lab. Our research explored how visualization literacy — the ability to read and interpret graphical displays of data — is represented in K–12 learning standards across the United States, collecting and analyzing over 5,000 visualization-related standards from a representative 20 states. I contributed to the qualitative coding and thematic analysis pipeline, helping to identify patterns in the tasks and visual idioms students are expected to learn across grade levels. As of July 2026, this work was conditionally accepted to the IEEE VIS 2026 poster session. The full work is currently in review for EuroVis 2027.",
     image: [
       {
         url: `${process.env.PUBLIC_URL}/IEEE_VisLit_poster.pdf`,
@@ -22,7 +22,7 @@ const projects = [
     title: "TRACE: Visualizing Parent-Child Physiological Concordance",
     category: "Northeastern University | Information Visualization",
     description:
-      "The goal of this project was to develop a dashboard that provides clinicians with a tool to communicate meaningful information to parents about their interactions during recorded interactions between parents and children with autism. This project was built in in collaboration with factulty from the Northeastern Vis Lab, Bouvé College of Health Sciences, and University of Kansas Medical Center with intended submission to EuroVis 2027. To learn more about the report behind the dashboard, click ",
+      "The goal of this project was to develop a dashboard that provides clinicians with a tool to communicate meaningful information to parents about their interactions during recorded interactions between parents and children with autism. This project was built in in collaboration with factulty from the Northeastern Vis Lab, Bouvé College of Health Sciences, and University of Kansas Medical Center with intended submission to IEEE VIS 2027. To learn more about the report behind the dashboard, click ",
     video: {
       url: `${process.env.PUBLIC_URL}/synchro-demo.mp4`,
       caption: "A quick overview of the dashboard built with Plotly Dash.",

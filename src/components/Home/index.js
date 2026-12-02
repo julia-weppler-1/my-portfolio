@@ -55,18 +55,11 @@ const HomePage = () => {
           </p>
           <br></br>
           <p>
-            My work since then has been fairly varied: a survey of visualization
-            literacy in K–12, sensor placement optimization in the Gulf of
-            Mexico, a clinical dashboard for physiological data, hazard layers
-            for catastrophe risk at Liberty Mutual, policy and research tools at
-            the Stockholm Environment Institute. A lot of it has been spatial,
-            and most of it involved the same challenge, which was getting the
-            results into a form the people who needed them could act on, whether
-            it be clinicians, researchers, underwriters, or planners. I'm
-            interested in visualization systems, spatial data analysis, and
-            machine learning for social and environmental impact. Underneath all
-            of that lies the challenge of understanding what people actually
-            take away from the things we build.
+            My current research focuses on visualization literacy and visualization designed for
+            different audiences and expertise levels. I am also interested in data communication and 
+            information visualization for applications in environmental science, policy, and human-AI interaction. 
+            My goal is to bridge the gap between scientific data and evidence-informed action by enabling decision-makers to act
+            on complex analyses with appropriately calibrated trust.  
           </p>
           <div className="about-details">
             <div className="detail-block">
